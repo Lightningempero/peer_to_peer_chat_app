@@ -17,9 +17,7 @@ Uses Socket.io for real time communication and stores user details in encrypted 
 
 
 
-```bash
-  git clone https://github.com/piyush-eon/mern-chat-app
-```
+
 
 Go to the project directory
 
